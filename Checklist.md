@@ -22,7 +22,7 @@
 
 [x] 第11課: The Particle Ga が I: The Subject Marker Ga が 
 
-[ ] 第12課: The Particle Wa は I: The Topic/Contrast Marker Wa は 
+[x] 第12課: The Particle Wa は I: The Topic/Contrast Marker Wa は 
 
 [ ] 第13課: Adjectives I: 形容詞 Keiyōshi
 
