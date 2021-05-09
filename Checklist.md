@@ -16,11 +16,11 @@
 
 [ ] 第8課: Nouns & Pronouns
 
-[ ] 第9課: Copular Sentences I: Plain Speech
+[x] 第9課: Copular Sentences I: Plain Speech
 
-[ ] 第10課: Copular Sentences II: Polite Speech 
+[x] 第10課: Copular Sentences II: Polite Speech 
 
-[ ] 第11課: The Particle Ga が I: The Subject Marker Ga が 
+[x] 第11課: The Particle Ga が I: The Subject Marker Ga が 
 
 [ ] 第12課: The Particle Wa は I: The Topic/Contrast Marker Wa は 
 
