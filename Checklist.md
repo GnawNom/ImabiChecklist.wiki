@@ -2,7 +2,7 @@
 
 [ ] 第2課: Pronunciation II: Consonants
 
-[ ] 第3課: Kana I: Hiragana ひらがな
+[x] 第3課: Kana I: Hiragana ひらがな
 
 [ ] 第4課: Kana II: Katakana カタカナ
 
@@ -12,7 +12,7 @@
 
 [ ] 第?課: Introduction to Kanji 漢字 II 
 
-[ ] 第7課: 10 Major Aspects
+[x] 第7課: 10 Major Aspects
 
 [ ] 第8課: Nouns & Pronouns
 
@@ -24,7 +24,7 @@
 
 [x] 第12課: The Particle Wa は I: The Topic/Contrast Marker Wa は 
 
-[ ] 第13課: Adjectives I: 形容詞 Keiyōshi
+[x] 第13課: Adjectives I: 形容詞 Keiyōshi
 
 [ ] 第14課: Adjectives II: 形容動詞 Keiyōdōshi
 
