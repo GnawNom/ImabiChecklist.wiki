@@ -26,21 +26,21 @@
 
 [x] 第13課: Adjectives I: 形容詞 Keiyōshi
 
-[ ] 第14課: Adjectives II: 形容動詞 Keiyōdōshi
+[x] 第14課: Adjectives II: 形容動詞 Keiyōdōshi
 
-[ ] 第15課: The Particle Wo: を I
+[x] 第15課: The Particle Wo: を I
 
-[ ] 第16課: Regular Verbs I: 一段 Ichidan Verbs
+[x] 第16課: Regular Verbs I: 一段 Ichidan Verbs
 
-[ ] 第17課: Regular Verbs II: 五段 Godan Verbs
+[x] 第17課: Regular Verbs II: 五段 Godan Verbs
 
-[ ] 第18課: The Irregular Verbs Suru & Kuru: する & 来る
+[x] 第18課: The Irregular Verbs Suru & Kuru: する & 来る
 
-[ ] 第19課: The Particle Ka: か
+[x] 第19課: The Particle Ka: か
 
-[ ] 第20課: The Particle Ka か II: With the Negative  
+[x] 第20課: The Particle Ka か II: With the Negative  
 
-[ ] 第21課: The Particle Ga が II: The Object Marker Ga が
+[x] 第21課: The Particle Ga が II: The Object Marker Ga が
 
 [ ] 第22課: The Particle Mo: も
 
